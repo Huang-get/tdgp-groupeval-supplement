@@ -1,0 +1,147 @@
+{
+ "高力度破坏": [
+  "break",
+  "rip",
+  "stab",
+  "cut",
+  "sharpen",
+  "grind",
+  "squeeze",
+  "press",
+  "tear-out"
+ ],
+ "轻力度精细": [
+  "peel",
+  "scrape",
+  "brush",
+  "pat",
+  "feel",
+  "sprinkle",
+  "season-with",
+  "add",
+  "dip",
+  "taste",
+  "spread"
+ ],
+ "快速往复": [
+  "shake",
+  "stir",
+  "swirl",
+  "scrub",
+  "rub",
+  "sweep",
+  "spray",
+  "squirt"
+ ],
+ "慢速持续": [
+  "knead",
+  "flatten",
+  "fold",
+  "roll",
+  "wash",
+  "dry",
+  "submerge"
+ ],
+ "大幅度位移": [
+  "take",
+  "put",
+  "move",
+  "throw",
+  "drop",
+  "carry",
+  "lift-up",
+  "lower",
+  "slide",
+  "pull-out",
+  "remove"
+ ],
+ "小幅度精确": [
+  "put-in",
+  "open",
+  "close",
+  "adjust",
+  "turn",
+  "screw",
+  "unscrew",
+  "flip",
+  "turn-down",
+  "increase",
+  "reverse",
+  "unwrap",
+  "unfold",
+  "unroll"
+ ],
+ "状态切换": [
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug",
+  "heat",
+  "bake",
+  "unfreeze",
+  "water",
+  "stop"
+ ],
+ "观察判断": [
+  "check",
+  "look-for",
+  "look-at",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if"
+ ],
+ "身体姿态": [
+  "enter",
+  "sit-on",
+  "wear",
+  "hang",
+  "cover"
+ ],
+ "摄入": [
+  "drink",
+  "eat",
+  "fork"
+ ],
+ "归置整理": [
+  "arrange",
+  "separate",
+  "stack",
+  "store",
+  "load",
+  "pack",
+  "tessellate",
+  "gather"
+ ],
+ "流体转移": [
+  "pour",
+  "empty",
+  "fill",
+  "serve",
+  "spoon",
+  "tip",
+  "spill",
+  "drain",
+  "flush",
+  "let-out",
+  "blow-out"
+ ],
+ "泛动词": [
+  "used",
+  "do",
+  "make",
+  "video",
+  "prepare",
+  "level",
+  "fix",
+  "hold",
+  "set",
+  "stick",
+  "pet-down",
+  "defoliate",
+  "set-off",
+  "tap-off"
+ ]
+}

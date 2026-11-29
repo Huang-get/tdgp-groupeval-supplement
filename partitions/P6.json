@@ -1,0 +1,157 @@
+{
+ "取放与位移": [
+  "take",
+  "put",
+  "put-in",
+  "gather",
+  "carry",
+  "lift-up",
+  "lower",
+  "drop",
+  "slide",
+  "move",
+  "remove",
+  "throw",
+  "pull-out",
+  "load"
+ ],
+ "刃具与破坏": [
+  "cut",
+  "peel",
+  "scrape",
+  "sharpen",
+  "stab",
+  "rip",
+  "break",
+  "tear-out",
+  "defoliate"
+ ],
+ "流体操作": [
+  "pour",
+  "empty",
+  "fill",
+  "drain",
+  "tip",
+  "spill",
+  "squirt",
+  "spray",
+  "tap-off",
+  "let-out",
+  "blow-out",
+  "flush"
+ ],
+ "盛取分餐": [
+  "spoon",
+  "serve",
+  "dip",
+  "add",
+  "sprinkle",
+  "season-with",
+  "spread"
+ ],
+ "混合与塑形": [
+  "stir",
+  "knead",
+  "fold",
+  "roll",
+  "flatten",
+  "swirl",
+  "shake",
+  "tessellate"
+ ],
+ "按压研磨": [
+  "press",
+  "grind",
+  "squeeze",
+  "pat",
+  "pet-down"
+ ],
+ "清洁去污": [
+  "wash",
+  "dry",
+  "scrub",
+  "submerge",
+  "brush",
+  "sweep",
+  "rub"
+ ],
+ "开合拆装": [
+  "open",
+  "close",
+  "unwrap",
+  "unroll",
+  "unfold",
+  "unscrew",
+  "screw"
+ ],
+ "通断连接": [
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug"
+ ],
+ "调节定向": [
+  "turn",
+  "adjust",
+  "turn-down",
+  "increase",
+  "reverse",
+  "flip"
+ ],
+ "加热处理": [
+  "heat",
+  "bake",
+  "water",
+  "unfreeze"
+ ],
+ "感知判断": [
+  "check",
+  "look-for",
+  "look-at",
+  "taste",
+  "feel",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if"
+ ],
+ "摄入": [
+  "drink",
+  "eat",
+  "fork"
+ ],
+ "穿戴覆盖": [
+  "cover",
+  "hang",
+  "wear",
+  "stick"
+ ],
+ "固定支撑": [
+  "hold",
+  "level",
+  "fix",
+  "set"
+ ],
+ "归置整理": [
+  "arrange",
+  "separate",
+  "stack",
+  "store",
+  "pack"
+ ],
+ "身体姿态": [
+  "enter",
+  "sit-on"
+ ],
+ "泛动词": [
+  "used",
+  "do",
+  "make",
+  "video",
+  "prepare",
+  "stop",
+  "set-off"
+ ]
+}

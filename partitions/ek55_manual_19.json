@@ -1,0 +1,247 @@
+{
+ "dataset": "EPIC-KITCHENS-55",
+ "n_verbs": 125,
+ "n_groups": 19,
+ "note": "verb ids 0-based; 6 verbs without action combinations are included",
+ "groups": [
+  {
+   "group_id": 0,
+   "group_name": "移动转移",
+   "verb_ids_0based": [
+    0,
+    1,
+    8,
+    9,
+    10,
+    22,
+    41,
+    61,
+    66,
+    72,
+    73,
+    81,
+    95
+   ]
+  },
+  {
+   "group_id": 1,
+   "group_name": "开启打开",
+   "verb_ids_0based": [
+    2,
+    3,
+    77,
+    83,
+    90,
+    94,
+    98
+   ]
+  },
+  {
+   "group_id": 2,
+   "group_name": "清洁",
+   "verb_ids_0based": [
+    4,
+    11,
+    49,
+    52,
+    53,
+    75,
+    76,
+    109
+   ]
+  },
+  {
+   "group_id": 3,
+   "group_name": "切割",
+   "verb_ids_0based": [
+    5,
+    16,
+    26,
+    27,
+    110
+   ]
+  },
+  {
+   "group_id": 4,
+   "group_name": "混合搅拌",
+   "verb_ids_0based": [
+    6,
+    14,
+    29,
+    40,
+    46,
+    93,
+    112
+   ]
+  },
+  {
+   "group_id": 5,
+   "group_name": "液体处理",
+   "verb_ids_0based": [
+    7,
+    18,
+    19,
+    24,
+    30,
+    44,
+    48,
+    64,
+    86,
+    88,
+    101,
+    107
+   ]
+  },
+  {
+   "group_id": 6,
+   "group_name": "开关通断",
+   "verb_ids_0based": [
+    12,
+    15,
+    70,
+    96
+   ]
+  },
+  {
+   "group_id": 7,
+   "group_name": "旋转调节",
+   "verb_ids_0based": [
+    13,
+    17,
+    32,
+    65,
+    71,
+    74,
+    124
+   ]
+  },
+  {
+   "group_id": 8,
+   "group_name": "检查感知",
+   "verb_ids_0based": [
+    20,
+    38,
+    39,
+    50,
+    57,
+    59,
+    99,
+    106,
+    115,
+    116,
+    121
+   ]
+  },
+  {
+   "group_id": 9,
+   "group_name": "挤压按压",
+   "verb_ids_0based": [
+    21,
+    23,
+    37,
+    55,
+    56,
+    114
+   ]
+  },
+  {
+   "group_id": 10,
+   "group_name": "添加调味",
+   "verb_ids_0based": [
+    25,
+    36,
+    60,
+    84
+   ]
+  },
+  {
+   "group_id": 11,
+   "group_name": "包裹悬挂穿戴",
+   "verb_ids_0based": [
+    28,
+    33,
+    62,
+    79,
+    113
+   ]
+  },
+  {
+   "group_id": 12,
+   "group_name": "破坏刺入",
+   "verb_ids_0based": [
+    31,
+    63,
+    78
+   ]
+  },
+  {
+   "group_id": 13,
+   "group_name": "固定拿持",
+   "verb_ids_0based": [
+    34,
+    97,
+    100
+   ]
+  },
+  {
+   "group_id": 14,
+   "group_name": "整理分类存放",
+   "verb_ids_0based": [
+    35,
+    43,
+    68,
+    69,
+    89,
+    102,
+    119,
+    123
+   ]
+  },
+  {
+   "group_id": 15,
+   "group_name": "身体移动",
+   "verb_ids_0based": [
+    42,
+    105
+   ]
+  },
+  {
+   "group_id": 16,
+   "group_name": "使用操作",
+   "verb_ids_0based": [
+    45,
+    92
+   ]
+  },
+  {
+   "group_id": 17,
+   "group_name": "烹饪食用",
+   "verb_ids_0based": [
+    47,
+    51,
+    58,
+    67,
+    82,
+    91,
+    103,
+    108,
+    111,
+    117,
+    118,
+    120
+   ]
+  },
+  {
+   "group_id": 18,
+   "group_name": "拉拽其他",
+   "verb_ids_0based": [
+    54,
+    80,
+    85,
+    87,
+    104,
+    122
+   ]
+  }
+ ]
+}

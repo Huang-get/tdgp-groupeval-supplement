@@ -1,0 +1,153 @@
+{
+ "转移-取放": [
+  "take",
+  "put",
+  "put-in",
+  "gather",
+  "carry",
+  "lift-up",
+  "lower",
+  "drop",
+  "slide",
+  "load",
+  "store",
+  "stack"
+ ],
+ "转移-抛投": [
+  "throw",
+  "pull-out",
+  "let-out",
+  "blow-out",
+  "spill"
+ ],
+ "转移-流体": [
+  "pour",
+  "empty",
+  "fill",
+  "serve",
+  "spoon",
+  "dip",
+  "tip",
+  "drain",
+  "flush",
+  "squirt",
+  "spray",
+  "tap-off"
+ ],
+ "形变-分离": [
+  "cut",
+  "peel",
+  "scrape",
+  "sharpen",
+  "rip",
+  "break",
+  "stab",
+  "defoliate",
+  "tear-out"
+ ],
+ "形变-组合": [
+  "stir",
+  "knead",
+  "fold",
+  "roll",
+  "flatten",
+  "swirl",
+  "shake",
+  "grind",
+  "press",
+  "squeeze",
+  "pat",
+  "tessellate"
+ ],
+ "状态-开合": [
+  "open",
+  "close",
+  "unwrap",
+  "unroll",
+  "unfold",
+  "unscrew",
+  "screw"
+ ],
+ "状态-通断": [
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug"
+ ],
+ "状态-调节": [
+  "turn",
+  "adjust",
+  "turn-down",
+  "increase",
+  "reverse",
+  "flip",
+  "level",
+  "fix",
+  "set"
+ ],
+ "状态-热": [
+  "heat",
+  "bake",
+  "water",
+  "unfreeze"
+ ],
+ "属性-施加": [
+  "add",
+  "sprinkle",
+  "season-with",
+  "spread",
+  "cover",
+  "stick",
+  "wear",
+  "hang"
+ ],
+ "属性-清洁": [
+  "wash",
+  "dry",
+  "scrub",
+  "submerge",
+  "brush",
+  "sweep",
+  "rub"
+ ],
+ "感知": [
+  "check",
+  "look-for",
+  "look-at",
+  "taste",
+  "feel",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if"
+ ],
+ "摄入": [
+  "drink",
+  "eat",
+  "fork"
+ ],
+ "姿态": [
+  "enter",
+  "sit-on",
+  "move",
+  "remove"
+ ],
+ "归置": [
+  "arrange",
+  "separate",
+  "pack"
+ ],
+ "其他": [
+  "used",
+  "do",
+  "make",
+  "video",
+  "prepare",
+  "stop",
+  "set-off",
+  "hold",
+  "pet-down"
+ ]
+}

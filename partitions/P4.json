@@ -1,0 +1,153 @@
+{
+ "食材预处理": [
+  "cut",
+  "peel",
+  "scrape",
+  "sharpen",
+  "rip",
+  "break",
+  "defoliate",
+  "stab"
+ ],
+ "取用与传递": [
+  "take",
+  "put",
+  "put-in",
+  "gather",
+  "carry",
+  "lift-up",
+  "lower",
+  "drop",
+  "slide",
+  "move",
+  "remove",
+  "load",
+  "pull-out",
+  "throw"
+ ],
+ "烹饪加热": [
+  "heat",
+  "bake",
+  "water",
+  "unfreeze",
+  "stir",
+  "swirl",
+  "flatten",
+  "knead",
+  "roll",
+  "fold",
+  "shake"
+ ],
+ "调味装盘": [
+  "add",
+  "sprinkle",
+  "season-with",
+  "spread",
+  "serve",
+  "spoon"
+ ],
+ "盛倒与容器": [
+  "pour",
+  "empty",
+  "fill",
+  "dip",
+  "tip",
+  "spill",
+  "drain",
+  "flush",
+  "squirt",
+  "let-out",
+  "blow-out",
+  "tap-off"
+ ],
+ "清洁整理": [
+  "wash",
+  "dry",
+  "scrub",
+  "submerge",
+  "brush",
+  "sweep",
+  "rub",
+  "spray",
+  "arrange",
+  "separate",
+  "stack",
+  "store",
+  "pack",
+  "tessellate"
+ ],
+ "开关电器": [
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug"
+ ],
+ "调节设备": [
+  "turn",
+  "adjust",
+  "turn-down",
+  "increase",
+  "reverse",
+  "screw",
+  "unscrew",
+  "flip"
+ ],
+ "检查确认": [
+  "check",
+  "look-for",
+  "look-at",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if",
+  "feel"
+ ],
+ "进食饮用": [
+  "drink",
+  "eat",
+  "fork",
+  "taste"
+ ],
+ "覆盖悬挂": [
+  "cover",
+  "hang",
+  "wear",
+  "stick"
+ ],
+ "固定支撑": [
+  "hold",
+  "level",
+  "fix",
+  "set"
+ ],
+ "身体动作": [
+  "enter",
+  "sit-on"
+ ],
+ "开合拆封": [
+  "open",
+  "close",
+  "unwrap",
+  "unroll",
+  "unfold",
+  "tear-out"
+ ],
+ "按压研磨": [
+  "press",
+  "grind",
+  "squeeze",
+  "pat",
+  "pet-down"
+ ],
+ "起止准备": [
+  "stop",
+  "prepare",
+  "used",
+  "do",
+  "make",
+  "video",
+  "set-off"
+ ]
+}

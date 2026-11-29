@@ -1,0 +1,159 @@
+{
+ "取放转移": [
+  "take",
+  "put",
+  "put-in",
+  "gather",
+  "carry",
+  "lift-up",
+  "lower",
+  "drop",
+  "throw",
+  "slide",
+  "move",
+  "remove",
+  "load",
+  "pull-out"
+ ],
+ "开合拆封": [
+  "open",
+  "close",
+  "unwrap",
+  "unscrew",
+  "unroll",
+  "unfold",
+  "tear-out"
+ ],
+ "清洁去污": [
+  "wash",
+  "dry",
+  "scrub",
+  "submerge",
+  "brush",
+  "sweep",
+  "rub",
+  "flush"
+ ],
+ "切割破坏": [
+  "cut",
+  "peel",
+  "scrape",
+  "sharpen",
+  "rip",
+  "stab",
+  "break"
+ ],
+ "搅拌塑形": [
+  "stir",
+  "shake",
+  "roll",
+  "knead",
+  "fold",
+  "flatten",
+  "swirl",
+  "pat",
+  "squeeze"
+ ],
+ "流体转移": [
+  "pour",
+  "empty",
+  "fill",
+  "spoon",
+  "serve",
+  "dip",
+  "squirt",
+  "spill",
+  "let-out",
+  "blow-out",
+  "tap-off",
+  "drain",
+  "tip"
+ ],
+ "开关通断": [
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug"
+ ],
+ "调节旋转": [
+  "turn",
+  "adjust",
+  "turn-down",
+  "increase",
+  "reverse",
+  "screw",
+  "flip"
+ ],
+ "感知判断": [
+  "check",
+  "look-for",
+  "look-at",
+  "taste",
+  "feel",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if"
+ ],
+ "按压研磨": [
+  "press",
+  "grind"
+ ],
+ "添加调味": [
+  "add",
+  "sprinkle",
+  "spray",
+  "season-with",
+  "spread"
+ ],
+ "覆盖悬挂": [
+  "cover",
+  "hang",
+  "wear",
+  "stick"
+ ],
+ "拿持固定": [
+  "hold",
+  "level",
+  "fix",
+  "set"
+ ],
+ "整理存放": [
+  "arrange",
+  "separate",
+  "stack",
+  "pack",
+  "tessellate",
+  "store"
+ ],
+ "身体姿态": [
+  "enter",
+  "sit-on"
+ ],
+ "加热处理": [
+  "heat",
+  "bake",
+  "water",
+  "unfreeze"
+ ],
+ "进食饮用": [
+  "drink",
+  "eat",
+  "fork"
+ ],
+ "起止准备": [
+  "stop",
+  "prepare"
+ ],
+ "泛动词": [
+  "used",
+  "do",
+  "video",
+  "make",
+  "pet-down",
+  "defoliate",
+  "set-off"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "抓取放置": [
+  "take",
+  "put",
+  "put-in",
+  "gather",
+  "drop",
+  "carry",
+  "lift-up",
+  "lower",
+  "slide",
+  "load",
+  "store",
+  "stack"
+ ],
+ "点接触施力": [
+  "press",
+  "pat",
+  "squeeze",
+  "pet-down",
+  "feel",
+  "hold"
+ ],
+ "刃具作用于物": [
+  "cut",
+  "peel",
+  "scrape",
+  "sharpen",
+  "stab",
+  "rip",
+  "break",
+  "tear-out"
+ ],
+ "容器间转移": [
+  "pour",
+  "fill",
+  "empty",
+  "serve",
+  "spoon",
+  "dip",
+  "tip",
+  "spill",
+  "squirt",
+  "drain",
+  "flush",
+  "spray"
+ ],
+ "往复摩擦": [
+  "wash",
+  "scrub",
+  "brush",
+  "rub",
+  "sweep",
+  "dry",
+  "grind",
+  "stir",
+  "swirl",
+  "knead",
+  "roll",
+  "flatten",
+  "fold",
+  "shake",
+  "submerge"
+ ],
+ "旋转离合": [
+  "open",
+  "close",
+  "unscrew",
+  "screw",
+  "turn",
+  "turn-on",
+  "turn-off",
+  "switch",
+  "plug-in",
+  "unplug",
+  "adjust",
+  "turn-down",
+  "increase",
+  "reverse",
+  "unroll",
+  "unfold",
+  "unwrap",
+  "flip"
+ ],
+ "悬挂覆盖": [
+  "cover",
+  "hang",
+  "wear",
+  "stick"
+ ],
+ "支撑固定": [
+  "level",
+  "fix",
+  "set"
+ ],
+ "视觉感知": [
+  "check",
+  "look-for",
+  "look-at",
+  "taste",
+  "measure",
+  "weigh",
+  "choose",
+  "realize",
+  "decide-if"
+ ],
+ "加热处理": [
+  "heat",
+  "bake",
+  "water",
+  "unfreeze",
+  "defoliate"
+ ],
+ "摄入": [
+  "drink",
+  "eat",
+  "fork"
+ ],
+ "整体位移": [
+  "move",
+  "remove",
+  "throw",
+  "pull-out",
+  "let-out",
+  "blow-out",
+  "set-off",
+  "enter",
+  "sit-on"
+ ],
+ "添加涂抹": [
+  "add",
+  "sprinkle",
+  "season-with",
+  "spread"
+ ],
+ "整理归置": [
+  "arrange",
+  "separate",
+  "pack",
+  "tessellate"
+ ],
+ "泛动词": [
+  "used",
+  "do",
+  "make",
+  "video",
+  "stop",
+  "prepare",
+  "tap-off"
+ ]
+}

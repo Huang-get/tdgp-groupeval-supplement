@@ -1,0 +1,213 @@
+{
+ "dataset": "EPIC-KITCHENS-100",
+ "n_verbs": 97,
+ "n_groups": 18,
+ "note": "verb ids 0-based; TDGP 18-group partition",
+ "groups": [
+  {
+   "group_id": 0,
+   "group_name": "取放转移",
+   "verb_ids_0based": [
+    0,
+    1,
+    12,
+    33,
+    59,
+    63,
+    79
+   ]
+  },
+  {
+   "group_id": 1,
+   "group_name": "搬运移动",
+   "verb_ids_0based": [
+    11,
+    31,
+    50,
+    61,
+    73,
+    89
+   ]
+  },
+  {
+   "group_id": 2,
+   "group_name": "开合开关",
+   "verb_ids_0based": [
+    3,
+    4,
+    6,
+    8,
+    86,
+    88,
+    91
+   ]
+  },
+  {
+   "group_id": 3,
+   "group_name": "清洗清洁",
+   "verb_ids_0based": [
+    2,
+    14,
+    25,
+    29,
+    55,
+    56,
+    57,
+    62
+   ]
+  },
+  {
+   "group_id": 4,
+   "group_name": "切割分离",
+   "verb_ids_0based": [
+    7,
+    19,
+    30,
+    37,
+    43,
+    49,
+    52,
+    81
+   ]
+  },
+  {
+   "group_id": 5,
+   "group_name": "混合塑形",
+   "verb_ids_0based": [
+    10,
+    22,
+    28,
+    47,
+    51,
+    74,
+    87,
+    95
+   ]
+  },
+  {
+   "group_id": 6,
+   "group_name": "倾倒分配",
+   "verb_ids_0based": [
+    9,
+    20,
+    26,
+    27,
+    42,
+    44,
+    46,
+    90
+   ]
+  },
+  {
+   "group_id": 7,
+   "group_name": "放置投掷",
+   "verb_ids_0based": [
+    5,
+    13,
+    16,
+    41,
+    82
+   ]
+  },
+  {
+   "group_id": 8,
+   "group_name": "调整控制",
+   "verb_ids_0based": [
+    17,
+    18,
+    21,
+    23,
+    32,
+    53,
+    65,
+    70,
+    94
+   ]
+  },
+  {
+   "group_id": 9,
+   "group_name": "检查感知",
+   "verb_ids_0based": [
+    24,
+    38,
+    48,
+    54,
+    69,
+    75
+   ]
+  },
+  {
+   "group_id": 10,
+   "group_name": "包裹覆盖",
+   "verb_ids_0based": [
+    36,
+    66
+   ]
+  },
+  {
+   "group_id": 11,
+   "group_name": "拆封剥离",
+   "verb_ids_0based": [
+    71,
+    83,
+    84,
+    96
+   ]
+  },
+  {
+   "group_id": 12,
+   "group_name": "抓持固定",
+   "verb_ids_0based": [
+    34,
+    64,
+    68,
+    76
+   ]
+  },
+  {
+   "group_id": 13,
+   "group_name": "烹饪备餐",
+   "verb_ids_0based": [
+    45,
+    92,
+    93
+   ]
+  },
+  {
+   "group_id": 14,
+   "group_name": "整理展开",
+   "verb_ids_0based": [
+    39,
+    40
+   ]
+  },
+  {
+   "group_id": 15,
+   "group_name": "摩擦旋转",
+   "verb_ids_0based": [
+    15,
+    58,
+    77,
+    78
+   ]
+  },
+  {
+   "group_id": 16,
+   "group_name": "饮食",
+   "verb_ids_0based": [
+    35,
+    60
+   ]
+  },
+  {
+   "group_id": 17,
+   "group_name": "其他",
+   "verb_ids_0based": [
+    67,
+    72,
+    80,
+    85
+   ]
+  }
+ ]
+}
